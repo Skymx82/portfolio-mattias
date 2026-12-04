@@ -130,7 +130,7 @@ export default function Contact() {
           </MagneticButton>
           <MagneticButton strength={0.25}>
             <a
-              href="https://www.linkedin.com/in/mattiasmathevon"
+              href="https://www.linkedin.com/in/mattias-mathevon/"
               target="_blank"
               rel="noopener noreferrer"
               className="contact-cta inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium text-fg transition-colors hover:border-accent hover:text-accent"

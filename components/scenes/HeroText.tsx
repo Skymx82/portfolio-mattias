@@ -17,7 +17,7 @@ const LINKS = [
     external: true,
   },
   {
-    href: "https://www.linkedin.com/in/mattiasmathevon",
+    href: "https://www.linkedin.com/in/mattias-mathevon/",
     label: "LinkedIn",
     Icon: LinkedInIcon,
     external: true,

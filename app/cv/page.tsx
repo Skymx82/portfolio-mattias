@@ -66,12 +66,12 @@ export default function CVPage() {
             <div className="flex items-center gap-2">
               <LinkedInIcon size={13} />
               <a
-                href="https://www.linkedin.com/in/mattiasmathevon"
+                href="https://www.linkedin.com/in/mattias-mathevon/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-accent"
               >
-                linkedin.com/in/mattiasmathevon
+                linkedin.com/in/mattias-mathevon
               </a>
             </div>
           </div>
