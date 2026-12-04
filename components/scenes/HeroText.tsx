@@ -101,12 +101,13 @@ export default function HeroText() {
       </h1>
 
       <p className="hero-tagline mt-8 max-w-2xl text-lg sm:text-xl text-fg/85 leading-relaxed">
-        Developpeur fullstack 19 ans. Fondateur d&apos;
-        <span className="text-accent">AutoSoft</span>, cofondateur Tolarys.
+        Etudiant en L3 MIAGE et developpeur fullstack, 19 ans. Je me
+        specialise en data et en IA. Fondateur d&apos;
+        <span className="text-accent">AutoSoft</span>.
       </p>
 
       <p className="hero-meta mt-3 font-mono text-[11px] uppercase tracking-[0.2em] text-muted">
-        BTS SIO SLAM 2e annee &middot; Candidat E6 mai 2026 &middot; Toulouse
+        L3 MIAGE &middot; Universite Toulouse Capitole &middot; Stage des le 17 mai 2027
       </p>
 
       <div className="mt-10 flex items-center gap-3">

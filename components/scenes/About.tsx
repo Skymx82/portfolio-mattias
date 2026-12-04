@@ -7,9 +7,9 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { easings, prefersReducedMotion } from "@/lib/motion";
 
 const PARAGRAPHS = [
-  "Etudiant en deuxieme annee de BTS SIO option SLAM a Toulouse. J'ai commence a coder pendant le lycee et j'ai monte mes premieres applications en parallele des etudes.",
+  "Etudiant en L3 MIAGE a l'Universite Toulouse Capitole, apres un BTS SIO option SLAM. Je me specialise en data et en intelligence artificielle, et je cherche un stage de 3 mois a partir du 17 mai 2027.",
   "Statut National d'Etudiant-Entrepreneur (SNEE) avec l'Universite Federale Toulouse Midi-Pyrenees. C'est dans ce cadre qu'AutoSoft, mon ERP SaaS pour auto-ecoles, est passe du prototype a la production en moins d'un an.",
-  "En parallele, je cofonde Tolarys, agence de developpement web Next.js + Supabase. Cinq clients accompagnes a date, conformite accessibilite RGAA 4.1, e-commerce Medusa, multitenant. La theorie BTS et le terrain entrepreneurial avancent ensemble.",
+  "En parallele, je cofonde Tolarys, agence de developpement web Next.js + Supabase. Cinq clients accompagnes a date, conformite accessibilite RGAA 4.1, e-commerce Medusa, multitenant. Les cours et le terrain entrepreneurial avancent ensemble.",
 ];
 
 const STATS = [
