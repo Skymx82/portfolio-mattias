@@ -33,7 +33,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Mattias Mathevon - Portfolio",
   description:
-    "Portfolio de Mattias Mathevon, developpeur fullstack 18 ans, fondateur d'AutoSoft, cofondateur Tolarys. Candidat BTS SIO SLAM E6 mai 2026.",
+    "Portfolio de Mattias Mathevon, etudiant en L3 MIAGE a Toulouse et developpeur fullstack, fondateur d'AutoSoft. Data, IA et interfaces web.",
 };
 
 export default function RootLayout({

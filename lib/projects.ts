@@ -1,5 +1,12 @@
 import type { LucideIcon } from "lucide-react";
-import { Car, Smartphone, Terminal, Monitor } from "lucide-react";
+import {
+  Car,
+  ChartScatter,
+  Smartphone,
+  Spade,
+  Terminal,
+  Monitor,
+} from "lucide-react";
 
 export type ProjectStatus = "production" | "en-cours" | "termine" | "prototype";
 
@@ -147,6 +154,82 @@ export const projects: ProjectMeta[] = [
         url: "/projets/autosoft/files/GUIDE_UTILISATEUR_AUTOSOFT.pdf",
       },
     ],
+  },
+  {
+    slug: "kmeans-python",
+    title: "K-means en Python",
+    tagline: "Machine learning code a la main, TP de L3 MIAGE",
+    description:
+      "Algorithme des k-moyennes (k-means) ecrit en Python, sans bibliotheque de machine learning. Le programme genere des nuages de points, choisit des centroides au hasard, range chaque point dans le groupe le plus proche puis recalcule les centroides, tour apres tour, avec un affichage matplotlib a chaque etape.",
+    context:
+      "Travail pratique de L3 MIAGE a l'Universite Toulouse Capitole. Objectif : comprendre un algorithme de machine learning de l'interieur, en le codant soi-meme plutot qu'en appelant scikit-learn.",
+    objectives: [
+      "Generer des donnees de test : plusieurs nuages de points autour de centres aleatoires",
+      "Partitionner les points par distance euclidienne, d'abord en 2 groupes puis en k groupes",
+      "Recalculer les centroides comme la moyenne de chaque groupe et gerer les groupes vides",
+      "Visualiser chaque tour pour voir l'algorithme converger",
+    ],
+    features: [
+      "Generation d'un ciel de points : nombre de nuages, densite et rayon parametrables",
+      "Choix aleatoire des centroides de depart parmi les points",
+      "Distance euclidienne et recherche du centroide le plus proche",
+      "Recalcul des centroides : un groupe vide garde son ancien centroide",
+      "Affichage matplotlib : une couleur par groupe, centroides en rouge",
+      "Version a 2 groupes, puis generalisation a k groupes",
+    ],
+    techs: ["Python", "matplotlib", "Machine learning", "Algorithmique"],
+    competences: [],
+    status: "termine",
+    periode: "2026",
+    client: "TP de L3 MIAGE, Universite Toulouse Capitole",
+    icon: ChartScatter,
+    images: [
+      {
+        src: "/projets/kmeans-python/images/points.png",
+        alt: "Nuage de points de depart",
+        caption: "Le ciel de depart : 4 nuages de 40 points",
+      },
+      {
+        src: "/projets/kmeans-python/images/resultat.png",
+        alt: "Groupes trouves par le k-means",
+        caption: "Les 4 groupes retrouves, avec leurs centroides en rouge",
+      },
+    ],
+    files: [],
+    github: "https://github.com/Skymx82/kmeans-python",
+  },
+  {
+    slug: "solitaire-python",
+    title: "Solitaire en Python",
+    tagline: "Jeu de cartes en mode texte, projet de L3 MIAGE en binome",
+    description:
+      "Le jeu du solitaire en mode texte, ecrit en Python avec Jules Damour. Le sujet interdisait les classes : tout le jeu repose sur des listes, des dictionnaires et des tuples. Menu, trois niveaux de difficulte, sauvegarde de la partie, annulation du dernier coup et un mode ou l'ordinateur joue seul.",
+    context:
+      "Projet d'algorithmique et de programmation Python de L3 MIAGE a l'Universite Toulouse Capitole, realise en binome et presente en soutenance en novembre 2026.",
+    objectives: [
+      "Modeliser les cartes, la pioche, la defausse, les colonnes et les fondations sans programmation objet",
+      "Verifier chaque coup selon les regles du solitaire",
+      "Decouper le programme en modules : affichage, deplacements, verifications, sauvegarde",
+      "Tester une partie complete de bout en bout",
+    ],
+    features: [
+      "Affichage colore dans le terminal, avec le nombre de cartes de la pioche et de la defausse",
+      "Deplacements entre defausse, colonnes et fondations, y compris une carte avec toutes celles posees dessus",
+      "Trois niveaux de difficulte : 1, 2 ou 3 cartes tirees a chaque pioche",
+      "Sauvegarde et reprise de la partie dans un fichier JSON",
+      "Annulation du dernier coup",
+      "Mode automatique : l'ordinateur classe les coups possibles du plus utile au moins utile et joue seul",
+      "Partie de demonstration testee de bout en bout : gagnee en 95 coups",
+    ],
+    techs: ["Python", "Algorithmique", "JSON", "Git"],
+    competences: [],
+    status: "termine",
+    periode: "Automne 2026",
+    client: "Projet de L3 MIAGE, en binome avec Jules Damour",
+    icon: Spade,
+    images: [],
+    files: [],
+    github: "https://github.com/Skymx82/solitaire_python",
   },
   {
     slug: "android-studio",

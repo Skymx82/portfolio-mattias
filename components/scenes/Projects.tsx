@@ -14,7 +14,8 @@ import { easings, prefersReducedMotion } from "@/lib/motion";
 
 export default function Projects() {
   const sectionRef = useRef<HTMLElement>(null);
-  const btsProjects = projects.filter((p) => p.slug !== "autosoft");
+  const featuredProjects = projects.filter((p) => p.slug !== "autosoft");
+  const tolarysSpan = featuredProjects.length % 2 === 0 ? "sm:col-span-2" : "";
 
   useEffect(() => {
     if (prefersReducedMotion()) return;
@@ -71,12 +72,12 @@ export default function Projects() {
           Au-dela d&apos;AutoSoft.
         </h2>
         <p className="mt-6 max-w-xl text-base sm:text-lg text-muted leading-relaxed">
-          Trois projets BTS documentes pour le passage E6, et quatorze
-          realisations livrees via Tolarys.
+          Deux projets Python codes en L3 MIAGE, trois projets de BTS
+          documentes, et quatorze realisations livrees via Tolarys.
         </p>
 
         <div className="mt-16 grid gap-6 sm:grid-cols-2">
-          {btsProjects.map((project) => {
+          {featuredProjects.map((project) => {
             const Icon = project.icon;
             return (
               <Link
@@ -132,7 +133,7 @@ export default function Projects() {
             );
           })}
 
-          <div className="project-card relative flex flex-col overflow-hidden rounded-lg border border-dashed border-border bg-surface/40 p-7 sm:col-span-2">
+          <div className={`project-card relative flex flex-col overflow-hidden rounded-lg border border-dashed border-border bg-surface/40 p-7 ${tolarysSpan}`}>
             <div className="flex items-start justify-between">
               <div className="rounded-xl border border-border bg-bg p-3 text-accent">
                 <Sparkles size={20} strokeWidth={1.5} />

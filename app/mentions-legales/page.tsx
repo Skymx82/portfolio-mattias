@@ -28,7 +28,7 @@ export default function MentionsLegalesPage() {
             <p>
               <strong className="text-fg">Mattias Mathevon</strong>
               <br />
-              Etudiant en BTS SIO SLAM, statut National d&apos;Etudiant-Entrepreneur (SNEE)
+              Etudiant en L3 MIAGE, statut National d&apos;Etudiant-Entrepreneur (SNEE)
               <br />
               Toulouse, France
               <br />

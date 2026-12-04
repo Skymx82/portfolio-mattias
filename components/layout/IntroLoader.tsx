@@ -98,7 +98,7 @@ export default function IntroLoader() {
         ))}
       </h1>
       <p className="intro-meta mt-8 font-mono text-[10px] uppercase tracking-[0.3em] text-accent">
-        Portfolio &middot; BTS SIO SLAM &middot; 2026
+        Portfolio &middot; L3 MIAGE &middot; 2026
       </p>
     </div>
   );

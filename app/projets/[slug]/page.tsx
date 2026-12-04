@@ -9,6 +9,7 @@ import {
   FileDown,
   Layers,
   ExternalLink,
+  Code2,
 } from "lucide-react";
 import {
   COMPETENCES_BTS,
@@ -84,6 +85,17 @@ export default async function ProjectPage({
           <p className="max-w-3xl text-lg sm:text-xl text-fg/85 leading-relaxed">
             {project.tagline}
           </p>
+          {project.github && (
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 self-start rounded-full border border-border bg-surface px-4 py-2 font-mono text-xs text-fg/85 transition-colors hover:border-accent/50 hover:text-accent"
+            >
+              <Code2 size={14} strokeWidth={1.5} />
+              Voir le code sur GitHub
+            </a>
+          )}
         </header>
 
         {/* Description */}
@@ -181,6 +193,7 @@ export default async function ProjectPage({
                 ))}
               </div>
             </div>
+            {project.competences.length > 0 && (
             <div>
               <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-muted">
                 Competences BTS mobilisees
@@ -199,6 +212,7 @@ export default async function ProjectPage({
                 ))}
               </ul>
             </div>
+            )}
           </div>
         </section>
 

@@ -71,7 +71,7 @@ export default function Contact() {
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-10">
         <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">
-          09 / Contact
+          07 / Contact
         </p>
 
         <h2 className="mt-6 font-display font-semibold leading-[0.95] tracking-tight text-fg text-[clamp(2.75rem,9vw,7rem)]">
@@ -110,7 +110,9 @@ export default function Contact() {
         <div className="mt-16 flex flex-wrap items-center gap-3">
           <MagneticButton strength={0.25}>
             <a
-              href="/cv"
+              href="/CV-Mattias-Mathevon.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="contact-cta inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-medium text-bg transition-colors hover:bg-accent/90"
             >
               <FileDown size={14} strokeWidth={1.5} />
@@ -130,7 +132,7 @@ export default function Contact() {
           </MagneticButton>
           <MagneticButton strength={0.25}>
             <a
-              href="https://www.linkedin.com/in/mattiasmathevon"
+              href="https://www.linkedin.com/in/mattias-mathevon/"
               target="_blank"
               rel="noopener noreferrer"
               className="contact-cta inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium text-fg transition-colors hover:border-accent hover:text-accent"

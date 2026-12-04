@@ -9,8 +9,6 @@ const NAV_LINKS = [
   { href: "#stages", label: "Parcours" },
   { href: "#autosoft", label: "Projet phare" },
   { href: "#projects", label: "Projets" },
-  { href: "#e5", label: "Competences" },
-  { href: "#veille", label: "Veille" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -53,13 +51,15 @@ export default function Navigation() {
                 {link.label}
               </a>
             ))}
-            <Link
-              href="/cv"
+            <a
+              href="/CV-Mattias-Mathevon.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="ml-3 inline-flex items-center gap-2 rounded-full bg-accent px-4 py-2 text-sm font-medium text-bg transition-colors hover:bg-accent/90"
             >
               <FileText size={14} strokeWidth={1.5} />
               CV
-            </Link>
+            </a>
           </div>
 
           <button
@@ -86,14 +86,16 @@ export default function Navigation() {
                   {link.label}
                 </a>
               ))}
-              <Link
-                href="/cv"
+              <a
+                href="/CV-Mattias-Mathevon.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setIsOpen(false)}
                 className="mt-3 inline-flex items-center gap-2 self-start rounded-full bg-accent px-4 py-2 text-sm font-medium text-bg transition-colors hover:bg-accent/90"
               >
                 <FileText size={14} strokeWidth={1.5} />
                 CV
-              </Link>
+              </a>
             </div>
           </div>
         )}

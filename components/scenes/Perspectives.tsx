@@ -20,11 +20,11 @@ const BLOCS = [
   {
     kicker: "Projet professionnel",
     icon: Briefcase,
-    title: "Independance complete",
-    subtitle: "Sans CDI intermediaire",
+    title: "Data et IA",
+    subtitle: "Stage de 3 mois des le 17 mai 2027",
     paragraphs: [
-      "Continuer AutoSoft et Tolarys en parallele du cursus pour consolider le chiffre d'affaires et l'effectif clients.",
-      "Objectif : sortir du cursus universitaire en independance complete, sans transition par le salariat.",
+      "Me specialiser en data et en intelligence artificielle : analyse de donnees en Python, machine learning, et IA branchee sur de vraies donnees.",
+      "Rejoindre une equipe technique a Toulouse ou quelqu'un de plus experimente relit mon code, sur un produit qui touche au reel : aero, spatial, energie, robotique, climat.",
     ],
   },
 ];
@@ -65,14 +65,14 @@ export default function Perspectives() {
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-10">
         <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">
-          08 / Apres
+          06 / Apres
         </p>
         <h2 className="mt-6 font-display font-semibold leading-[0.95] tracking-tight text-fg text-[clamp(2.5rem,7vw,5rem)]">
           Perspectives.
         </h2>
         <p className="mt-6 max-w-xl text-base sm:text-lg text-muted leading-relaxed">
-          La suite est plannifiee, sans rhetorique. Universitaire d&apos;un cote,
-          entrepreneuriale de l&apos;autre.
+          La suite est planifiee : la L3 MIAGE d&apos;un cote, un stage en data
+          et en IA de l&apos;autre.
         </p>
 
         <div className="mt-16 grid gap-8 md:grid-cols-2 md:gap-10">
