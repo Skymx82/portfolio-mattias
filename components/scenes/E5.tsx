@@ -27,6 +27,7 @@ const COMPETENCES = [
 
 export default function E5() {
   const sectionRef = useRef<HTMLElement>(null);
+  const btsProjects = projects.filter((p) => p.competences.length > 0);
 
   useEffect(() => {
     if (prefersReducedMotion()) return;
@@ -92,7 +93,7 @@ export default function E5() {
                 <th className="px-6 py-5 text-left font-mono text-[10px] uppercase tracking-[0.2em] text-muted">
                   Competence
                 </th>
-                {projects.map((p) => (
+                {btsProjects.map((p) => (
                   <th
                     key={p.slug}
                     className="px-3 py-5 text-center font-mono text-[10px] uppercase tracking-[0.2em] text-muted"
@@ -118,7 +119,7 @@ export default function E5() {
                       </span>
                     </div>
                   </td>
-                  {projects.map((p) => {
+                  {btsProjects.map((p) => {
                     const active = p.competences.includes(ci);
                     return (
                       <td
