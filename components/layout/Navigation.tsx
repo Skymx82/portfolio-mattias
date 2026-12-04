@@ -9,8 +9,6 @@ const NAV_LINKS = [
   { href: "#stages", label: "Parcours" },
   { href: "#autosoft", label: "Projet phare" },
   { href: "#projects", label: "Projets" },
-  { href: "#e5", label: "Competences" },
-  { href: "#veille", label: "Veille" },
   { href: "#contact", label: "Contact" },
 ];
 
