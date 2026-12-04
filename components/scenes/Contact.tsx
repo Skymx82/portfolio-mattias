@@ -110,7 +110,9 @@ export default function Contact() {
         <div className="mt-16 flex flex-wrap items-center gap-3">
           <MagneticButton strength={0.25}>
             <a
-              href="/cv"
+              href="/CV-Mattias-Mathevon.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="contact-cta inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-medium text-bg transition-colors hover:bg-accent/90"
             >
               <FileDown size={14} strokeWidth={1.5} />
